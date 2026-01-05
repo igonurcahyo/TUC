@@ -1,0 +1,2 @@
+Intent labels (4): ['get_info_dosen', 'get_jadwal', 'get_ruangan', 'get_tugas_untuk_mata_kuliah']
+Slot labels (9): ['PAD', 'UNK', 'O', 'B-MATKUL', 'B-NAMA_DOSEN', 'B-WAKTU', 'I-MATKUL', 'I-NAMA_DOSEN', 'I-WAKTU']
